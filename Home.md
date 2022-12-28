@@ -1,1 +1,5 @@
-Welcome to the ArduinoNewYearTree wiki!
+Добро пожаловать на Wiki страничку проекта ArduinoNewYearTree!
+
+New Year Tree - в переводе с английского означает Новогодняя Ёлка. Здесь будет рассказано, как можно сделать сувенирную новогоднюю ёлку на основе платы [Arduino Nano](http://wiki.amperka.ru/%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%8B:arduino-nano). Сделанную ёлочку можно потом подарить на новый год младшим брату или сестре, девушке, родителям, просто близки людям.
+
+## [Покупка платы](https://github.com/Gehar/ArduinoNewYearTree/wiki/%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0-%D0%BF%D0%BB%D0%B0%D1%82%D1%8B)
